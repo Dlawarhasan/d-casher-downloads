@@ -12,4 +12,4 @@ This repository only carries the installers; download page:
 
 iPhone and iPad: on the App Store. The app finds new versions itself under Settings → App.
 
-Support: WhatsApp +964 770 058 1716
+Support: WhatsApp [+964 780 387 7515](https://wa.me/9647803877515)
